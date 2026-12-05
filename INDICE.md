@@ -14,4 +14,4 @@
 
 ## Es correlativa de
 
-- `SI307` — Orientación a Objetos 2 — [3er · Objetos 2](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/Objetos2)
+- `SI307` — Orientación a Objetos 2 — [3er · Objetos 2](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre1/Objetos2/INDICE.md)
