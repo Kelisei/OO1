@@ -8,6 +8,13 @@
 
 - `Ejercicios/` — ejercicios en Java
 
+## Parciales
+
+- [Exámenes OO1](Ejercicios/ejercicio18/examenes_OO1.pdf)
+- [Exámenes OO1 (2)](Ejercicios/ejercicio18/examenes_OO1%20%282%29.pdf)
+- [Exámenes OO1 (3)](Ejercicios/ejercicio18/examenes_OO1%20%283%29.pdf)
+- [Parcialito](Ejercicios/ejercicio18/parcialito_insta_nashe.pdf)
+
 ## Correlativas
 
 - `SI107` — Taller de Programación — [UNLP-INFORMATICA](https://github.com/Kelisei/UNLP-INFORMATICA-1erA-o-Algoritmos-y-resoluciones/blob/main/INDICE.md)
