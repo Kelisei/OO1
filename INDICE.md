@@ -4,9 +4,9 @@
 
 [← Índice central](https://github.com/Kelisei/facultad#plan-2021) · [README del repo](README.md)
 
-## Contenido del repo
+## Prácticas
 
-- `Ejercicios/` — ejercicios en Java
+- [Ejercicios en Java](Ejercicios/)
 
 ## Parciales
 
