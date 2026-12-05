@@ -23,3 +23,26 @@
 hs_err_pid*
 replay_pid*
 /.metadata/
+
+# Build y artefactos
+target/
+build/
+dist/
+out/
+obj/
+bin/
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.o
+*.obj
+*.exe
+*.dll
+*.tmp
+# IDE y sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
